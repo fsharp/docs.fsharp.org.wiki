@@ -2,6 +2,10 @@
 
 [Proposal](https://github.com/fsharp/fsharp.org/issues/995)
 
+Assuming we use FSDocs + Markdown files to generate the entire site. Do we need to discuss possibly using Jekyll or Hugo in conjunction with FSDocs?
+
+Another idea is that the content discussed below could go into fsharp.org/docs rather than docs.fsharp.org. Is that an idea we want to pursue?
+
  - [ ] Setup FSDocs Github action, based on fsharp-core-docs Should publish `output` folder.
  - [ ] Include F# Library Reference -- Generated API docs. currently [here](https://github.com/fsharp/fsharp-core-docs)
  - [ ] Include (convert?) Spec non-markdown content  -- currently [here](https://fsharp.github.io/fsharp-core-docs)
