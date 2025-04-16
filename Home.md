@@ -4,6 +4,8 @@
 
 Assuming we use FSDocs + Markdown files to generate the entire site. Do we need to discuss possibly using Jekyll or Hugo in conjunction with FSDocs?
 
+Hugo allows you to use remote sources for content. Perhaps that way the various documentation could remain in the repos they are in now, rather than migrating into this repo. This repo would just be a Hugo site + build scripts etc.
+
 Another idea is that the content discussed below could go into fsharp.org/docs rather than docs.fsharp.org. Is that an idea we want to pursue?
 
  - [ ] Setup FSDocs Github action, based on fsharp-core-docs Should publish `output` folder.
