@@ -8,6 +8,8 @@ Hugo allows you to use remote sources for content. Perhaps that way the various 
 
 Another idea is that the content discussed below could go into fsharp.org/docs rather than docs.fsharp.org. Is that an idea we want to pursue?
 
+## Tasks
+
  - [ ] Setup FSDocs Github action, based on fsharp-core-docs Should publish `output` folder.
  - [ ] Include F# Library Reference -- Generated API docs. currently [here](https://github.com/fsharp/fsharp-core-docs)
  - [ ] Include (convert?) Spec non-markdown content  -- currently [here](https://fsharp.github.io/fsharp-core-docs)
